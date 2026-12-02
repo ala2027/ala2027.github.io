@@ -118,11 +118,11 @@ input, select, textarea {
 
 		a:hover {
 			border-bottom-color: transparent;
-            color: #0b4f7a !important;
+            color: #0b4f44 !important;
 		}
 
 	strong, b {
-        color: #0b4f7a !important;
+        color: #0b4f44 !important;
 		font-weight: 700;
 	}
 
@@ -182,7 +182,7 @@ input, select, textarea {
         background: #ffffff;
         border: solid 1px #e4e4e4;
         border-radius: 8px;
-        box-shadow: 0 0.75rem 1.75rem rgba(25, 49, 72, 0.08);
+        box-shadow: 0 0.75rem 1.75rem rgba(15, 60, 52, 0.08);
         overflow: hidden;
     }
 
@@ -217,7 +217,7 @@ input, select, textarea {
     }
 
     #awards .award-content h4 {
-        color: #0b4f7a;
+        color: #0b4f44;
         font-size: 1.05em;
         line-height: 1.35;
         margin: 0 0 0.75rem 0;
@@ -240,7 +240,7 @@ input, select, textarea {
 
     #about .topics-interest summary,
     #pc .pc-reviewers summary {
-        color: #0b4f7a;
+        color: #0b4f44;
         cursor: pointer;
         font-weight: 700;
     }
@@ -268,7 +268,7 @@ input, select, textarea {
 	h1, h2, h3, h4, h5, h6 {
         /* color: #AD4824; */
 		/* color: #57b6ff; */
-		color: #237fd2;
+		color: #12806d;
 		font-weight: 700;
 		line-height: 1em;
 		margin: 0 0 0.5625em 0;
@@ -1950,8 +1950,8 @@ input, select, textarea {
 
 	header.major h2 {
 		/* color: #811800; */
-		/* color: #57b7ff; */
-		color: #237fd2;
+		/* color: #2fa38c; */
+		color: #12806d;
 		font-size: 3.5em;
 	}
 
@@ -2014,7 +2014,7 @@ input, select, textarea {
 	input[type="email"]:focus,
 	select:focus,
 	textarea:focus {
-            border-color: #57b7ff;
+            border-color: #2fa38c;
 	}
 
 	select {
@@ -2115,8 +2115,8 @@ input, select, textarea {
 		input[type="checkbox"]:focus + label:before,
 		input[type="radio"]:focus + label:before {
             /* border-color: #811800; */
-            /* border-color: #57b7ff; */
-			border-color: #237fd2;
+            /* border-color: #2fa38c; */
+			border-color: #12806d;
 		}
 
 	input[type="checkbox"] + label:before {
@@ -2350,6 +2350,7 @@ input, select, textarea {
 			display: block;
 			height: 20em;
 			border-radius: 0;
+			margin-bottom: 2.25em;
 		}
     .image.main h2{
         position: absolute;
@@ -2540,15 +2541,6 @@ input, select, textarea {
 
         }
 
-i.fa {
-    display: inline-block;
-    border-radius: 60px;
-    box-shadow: 0px 0px 2px #888;
-    padding: 0.5em 0.6em;
-    text-decoration: none;
-}
-
-
 /* Feature Icons */
 
 	ul.feature-icons {
@@ -2576,7 +2568,7 @@ i.fa {
 			}
 
 			ul.feature-icons li:before {
-				background: #0b4f7a !important;
+				background: #0b4f44 !important;
 				border-radius: 100%;
 				color: #FFFFFF;
 				display: block;
@@ -2711,7 +2703,7 @@ i.fa {
 	input[type="reset"]:hover,
 	input[type="button"]:hover,
 	.button:hover {
-			background-color: #57b7ff;
+			background-color: #2fa38c;
 			color: #FFF2D2 !important;
 		}
 
@@ -2792,7 +2784,7 @@ i.fa {
 	input[type="reset"].primary,
 	input[type="button"].primary,
 	.button.primary {
-			background-color: #0b4f7a;
+			background-color: #0b4f44;
 			color: #FFF2D2 !important;
 		}
 
@@ -2800,14 +2792,14 @@ i.fa {
 			input[type="reset"].primary:hover,
 			input[type="button"].primary:hover,
 			.button.primary:hover {
-				background-color: #57b7ff ;
+				background-color: #2fa38c ;
 			}
 
 			input[type="submit"].primary:active,
 			input[type="reset"].primary:active,
 			input[type="button"].primary:active,
 			.button.primary:active {
-				background-color: #57b7ff ;
+				background-color: #2fa38c ;
 			}
 
 		input[type="submit"].disabled, input[type="submit"]:disabled,
@@ -2875,8 +2867,8 @@ i.fa {
 		-ms-justify-content: space-between;
 		justify-content: space-between;
         /* background: #AD4824; */
-        /* background: #57b7ff; */
-        background: #169ddd;
+        /* background: #2fa38c; */
+        background: #0f6b5c;
 		color: #f9f9f9;
 		height: 100%;
 		overflow-y: auto;
@@ -3028,7 +3020,7 @@ i.fa {
 						#header > nav ul li a.active {
 							background: #fff;
 							/* color: #811800 !important; */
-							color: #0b4f7a !important;
+							color: #0b4f44 !important;
 						}
 
 					#header > nav ul li:first-child {
@@ -3061,32 +3053,28 @@ i.fa {
 	#footer {
 		background: #fafafa;
 		border-top: 0;
-		color: #c0c0c0;
+		color: #999;
 		overflow: hidden;
-		padding: 4em 0 2em 0;
+		padding: 3em 0;
 	}
 
 		#footer .copyright {
-			line-height: 1em;
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.5em 2em;
+			justify-content: center;
+			line-height: 1.5em;
 			list-style: none;
+			margin: 0;
 			padding: 0;
 		}
 
 			#footer .copyright li {
-				border-left: solid 1px #d4d4d4;
-				display: inline-block;
 				font-size: 0.8em;
-				margin-left: 1em;
-				padding-left: 1em;
 			}
 
-				#footer .copyright li:first-child {
-					border-left: 0;
-					margin-left: 0;
-					padding-left: 0;
-				}
-
 				#footer .copyright li a {
+					border-bottom: 0;
 					color: inherit;
 				}
 
@@ -3292,7 +3280,7 @@ i.fa {
 					}
 
 					#titleBar .toggle:before {
-						background: #57a5ff;
+						background: #0f6b5c;
 						/* background: #811800; */
 						color: #FFF2D2;
 						content: '\f0c9';
@@ -3448,17 +3436,10 @@ i.fa {
 				text-align: center;
 			}
 
-				#footer .copyright li {
-					border-left: 0;
-					display: block;
-					line-height: 1.75em;
-					margin: 0.75em 0 0 0;
-					padding-left: 0;
+				#footer .copyright {
+					align-items: center;
+					flex-direction: column;
 				}
-
-					#footer .copyright li:first-child {
-						margin-top: 0;
-					}
 
 		/* Header Panel */
 
